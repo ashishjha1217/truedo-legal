@@ -31,7 +31,7 @@ window.LEGAL = (function () {
   "li": "Apple Reminders sync is optional and off until you turn it on. When it is on, your reminders and TrueDo tasks are kept in step both ways (section 3.3)."
  },
  {
-  "li": "Bank emails is optional and off until you connect Gmail. TrueDo then reads only bank and card alert emails, on your iPhone, and saves the amount, merchant and date of each spend or income. Your emails are never stored or sent to our servers or to AI (section 3.4)."
+  "li": "Bank emails is optional and off until you connect Gmail. TrueDo then reads only bank and card alert emails, on your iPhone, and saves the amount, merchant and date of each spend or income to your account, like an entry you add yourself. Your emails themselves are never stored or sent to our servers or to AI (section 3.4)."
  },
  {
   "li": "We do not sell your personal information, show ads, use third-party advertising, analytics or tracking SDKs, or track you across other companies' apps and websites."
@@ -64,7 +64,7 @@ window.LEGAL = (function () {
   "li": "Tasks and habits — tasks and subtasks, categories, dates and reminders, habits and their history, counters and timers."
  },
  {
-  "li": "Money — the accounts and balances you enter, transactions, categories, budgets, savings goals, assets and investments you add, recurring payments and subscriptions, and your Dues (the names of people and the amounts you record as owed). We do not connect to your bank, card or payment accounts and do not import transactions automatically: TrueDo holds only what you enter."
+  "li": "Money — your accounts and balances, transactions, categories, budgets, savings goals, assets and investments, recurring payments and subscriptions, and your Dues (the names of people and the amounts you record as owed). We do not connect to your bank, card or payment accounts. TrueDo holds what you enter yourself and, only if you turn on Bank emails, the entries it adds from your bank and card alert emails (section 3.4)."
  },
  {
   "li": "Health journal — if you use Health: your health profile (such as age, sex, height, weight, goal weight, activity level, sleep and lifestyle habits and food preferences), the meals, weight, steps and other entries you log, your groceries and favourite foods, and your health score."
@@ -103,7 +103,7 @@ window.LEGAL = (function () {
   "p": "3.4 Information from your bank emails (optional)"
  },
  {
-  "p": "If you turn on Bank emails (Profile → App settings → Bank emails) and connect your Gmail account, TrueDo asks Google for read-only access to your Gmail. TrueDo uses it only to find alert emails sent by banks and card issuers, such as \"Rs 450 debited\" or \"spent on your credit card\", so it can add those spends and income to Money for you. These emails are read on your iPhone. For each real spend or income, TrueDo saves the amount, the merchant or sender name, the date, and which bank account or card it belongs to (its last four digits), and stores that entry with your other money entries (section 9), where it is treated like an entry you add yourself. TrueDo never stores your emails, never sends them to our servers or to Google Gemini, never reads or changes any other email, and never sends email. Emails such as one-time passwords, statements and offers are skipped."
+  "p": "If you turn on Bank emails (Profile → App settings → Bank emails) and connect your Gmail account, TrueDo asks Google for read-only access to your Gmail. TrueDo uses it only to find alert emails sent by banks and card issuers, such as \"Rs 450 debited\" or \"spent on your credit card\", so it can add those spends and income to Money for you. These emails are read on your iPhone. For each real spend or income, TrueDo saves the amount, the merchant or sender name, the date, and which bank account or card it belongs to (its last four digits) and, when the alert shows it, that account's available balance, and stores that entry with your other money entries, where it is treated like an entry you add yourself. These entries, the category you choose for each merchant and the Gmail address you connected are synced to your TrueDo account on Google Firebase like the rest of your data (section 9), and, only if you have turned on TrueDo AI, recent entries (for example their merchant, amount, category and date) can be included in AI requests in the same way as entries you type yourself (section 6.3); your emails themselves never are. TrueDo never stores your emails, never sends them to our servers or to Google Gemini, never reads or changes any other email, and never sends email. Emails such as one-time passwords, statements and offers are skipped."
  },
  {
   "p": "Google keeps your sign-in for Gmail on your device so that TrueDo can check for new alerts when you open the app. You can disconnect at any time by switching Bank emails off, which also removes TrueDo's access at Google, or at myaccount.google.com/permissions. Entries already added stay in your account until you delete them."
