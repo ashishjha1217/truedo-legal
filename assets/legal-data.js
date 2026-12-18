@@ -4,13 +4,13 @@
 window.LEGAL = (function () {
   const APP = "TrueDo";
   const CONTACT = "ashishjhadeveloper@gmail.com";
-  const EFFECTIVE = "October 25, 2026";
+  const EFFECTIVE = "December 18, 2026";
   const PRIVACY = [
  {
   "p": "This Privacy Policy explains how TrueDo collects, uses, shares, stores and protects your personal information when you use the TrueDo app for iPhone and iPad and the related services we provide (together, the \"Service\"), and the choices and rights you have. In this policy, \"TrueDo\", \"we\", \"us\" and \"our\" mean Ashish Jha, the individual developer who provides the Service. Please read it together with our Terms of Service. If you do not agree with this policy, please do not use the Service."
  },
  {
-  "note": "Effective October 25, 2026"
+  "note": "Effective December 18, 2026"
  },
  {
   "h2": "1. Key points"
@@ -29,6 +29,9 @@ window.LEGAL = (function () {
  },
  {
   "li": "Apple Reminders sync is optional and off until you turn it on. When it is on, your reminders and TrueDo tasks are kept in step both ways (section 3.3)."
+ },
+ {
+  "li": "Bank emails is optional and off until you connect Gmail. TrueDo then reads only bank and card alert emails, on your iPhone, and saves the amount, merchant and date of each spend or income. Your emails are never stored or sent to our servers or to AI (section 3.4)."
  },
  {
   "li": "We do not sell your personal information, show ads, use third-party advertising, analytics or tracking SDKs, or track you across other companies' apps and websites."
@@ -97,7 +100,19 @@ window.LEGAL = (function () {
   "p": "If you turn on Apple Reminders sync (Profile → Apple Reminders), TrueDo reads the reminders in the lists you choose and saves them as tasks in your account, and adds your TrueDo tasks to Apple Reminders, so changes, completions and deletions in one app show in the other. What comes across is each reminder's title, notes, date and time, repeat, priority, list and whether it is done. Reminders brought in are stored with your other tasks (section 9) and are treated like any task you add yourself. Locations, tags and images on a reminder are never read. You can turn sync off in TrueDo or stop access at any time in iOS Settings → Apps → TrueDo → Reminders; tasks already brought in stay in your account until you delete them."
  },
  {
-  "p": "3.4 Information collected automatically"
+  "p": "3.4 Information from your bank emails (optional)"
+ },
+ {
+  "p": "If you turn on Bank emails (Profile → App settings → Bank emails) and connect your Gmail account, TrueDo asks Google for read-only access to your Gmail. TrueDo uses it only to find alert emails sent by banks and card issuers, such as \"Rs 450 debited\" or \"spent on your credit card\", so it can add those spends and income to Money for you. These emails are read on your iPhone. For each real spend or income, TrueDo saves the amount, the merchant or sender name, the date, and which bank account or card it belongs to (its last four digits), and stores that entry with your other money entries (section 9), where it is treated like an entry you add yourself. TrueDo never stores your emails, never sends them to our servers or to Google Gemini, never reads or changes any other email, and never sends email. Emails such as one-time passwords, statements and offers are skipped."
+ },
+ {
+  "p": "Google keeps your sign-in for Gmail on your device so that TrueDo can check for new alerts when you open the app. You can disconnect at any time by switching Bank emails off, which also removes TrueDo's access at Google, or at myaccount.google.com/permissions. Entries already added stay in your account until you delete them."
+ },
+ {
+  "p": "TrueDo's use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy (https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements. Information from your Gmail is used only to provide Bank emails to you. It is never used for advertising, never sold, never used to train AI models, and never read by people, except with your permission for a specific message, when needed for security, or to comply with the law."
+ },
+ {
+  "p": "3.5 Information collected automatically"
  },
  {
   "li": "Usage records — to run the Service, manage its costs and apply plan limits, the app keeps one usage record per day for your account. It counts app opens, AI requests and AI usage and how often features are used, and notes your plan and trial status, app version, platform and the email address on your account. It never contains the content of your tasks, notes, money, health data or conversations. We do not use third-party analytics, advertising or crash-reporting SDKs."
@@ -486,7 +501,7 @@ window.LEGAL = (function () {
   "p": "Please read these Terms carefully. They include important limits on our liability (section 16) and explain how disputes are resolved (section 18). By creating an account, or by downloading, installing, accessing or using the Service, you agree to these Terms and acknowledge our Privacy Policy. If you do not agree, do not use the Service."
  },
  {
-  "note": "Effective October 25, 2026"
+  "note": "Effective December 18, 2026"
  },
  {
   "h2": "1. Definitions"
