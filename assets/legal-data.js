@@ -4,13 +4,13 @@
 window.LEGAL = (function () {
   const APP = "TrueDo";
   const CONTACT = "ashishjhadeveloper@gmail.com";
-  const EFFECTIVE = "December 18, 2026";
+  const EFFECTIVE = "December 20, 2026";
   const PRIVACY = [
  {
   "p": "This Privacy Policy explains how TrueDo collects, uses, shares, stores and protects your personal information when you use the TrueDo app for iPhone and iPad and the related services we provide (together, the \"Service\"), and the choices and rights you have. In this policy, \"TrueDo\", \"we\", \"us\" and \"our\" mean Ashish Jha, the individual developer who provides the Service. Please read it together with our Terms of Service. If you do not agree with this policy, please do not use the Service."
  },
  {
-  "note": "Effective December 18, 2026"
+  "note": "Effective December 20, 2026"
  },
  {
   "h2": "1. Key points"
@@ -397,7 +397,7 @@ window.LEGAL = (function () {
   "li": "While your account is active — we keep your data for as long as you have an account, so that the Service can work."
  },
  {
-  "li": "Items you delete — when you delete an item, it is removed from our database straight away, and Vault files and photos you delete are removed from file storage."
+  "li": "Items you delete — when you delete an item, it moves to Recently deleted (Profile → Recently deleted) and stays in your account for 30 days, so that you can restore it. After 30 days, or as soon as you delete it forever or empty Recently deleted, it is removed from our database, and its Vault files and photos are removed from file storage."
  },
  {
   "li": "Deleting your account — Profile → Delete account deletes your profile, all your synced content (tasks, habits, money, health data, Vault items and files, chats and AI memory), your username, the invitations you sent or received, the sharing records for items you shared and your usage records, and then your sign-in account. If iOS asks you to sign in again to finish, your data has already been deleted; sign in once more to complete the deletion of your sign-in account."
@@ -501,7 +501,7 @@ window.LEGAL = (function () {
   "p": "Please read these Terms carefully. They include important limits on our liability (section 16) and explain how disputes are resolved (section 18). By creating an account, or by downloading, installing, accessing or using the Service, you agree to these Terms and acknowledge our Privacy Policy. If you do not agree, do not use the Service."
  },
  {
-  "note": "Effective December 18, 2026"
+  "note": "Effective December 20, 2026"
  },
  {
   "h2": "1. Definitions"
