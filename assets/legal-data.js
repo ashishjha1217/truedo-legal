@@ -4,19 +4,19 @@
 window.LEGAL = (function () {
   const APP = "TrueDo";
   const CONTACT = "ashishjhadeveloper@gmail.com";
-  const EFFECTIVE = "December 20, 2026";
+  const EFFECTIVE = "December 24, 2026";
   const PRIVACY = [
  {
   "p": "This Privacy Policy explains how TrueDo collects, uses, shares, stores and protects your personal information when you use the TrueDo app for iPhone and iPad and the related services we provide (together, the \"Service\"), and the choices and rights you have. In this policy, \"TrueDo\", \"we\", \"us\" and \"our\" mean Ashish Jha, the individual developer who provides the Service. Please read it together with our Terms of Service. If you do not agree with this policy, please do not use the Service."
  },
  {
-  "note": "Effective December 20, 2026"
+  "note": "Effective December 24, 2026"
  },
  {
   "h2": "1. Key points"
  },
  {
-  "li": "We collect the information you give us, such as your account details and the content you create, and the limited technical and usage information we need to run the Service."
+  "li": "We collect the information you give us, such as your account details and the content you create, and the limited technical and usage information we need to run and improve the Service."
  },
  {
   "li": "Your data is stored with Google Firebase. It is encrypted in transit and at rest, and some profile fields get an extra layer of encryption, but your tasks, money, health logs, notes and other content are not end-to-end encrypted (section 9)."
@@ -34,7 +34,10 @@ window.LEGAL = (function () {
   "li": "Bank emails is optional and off until you connect Gmail. TrueDo then reads only bank and card alert emails, on your iPhone, and saves the amount, merchant and date of each spend or income to your account, like an entry you add yourself. Your emails themselves are never stored or sent to our servers or to AI (section 3.4)."
  },
  {
-  "li": "We do not sell your personal information, show ads, use third-party advertising, analytics or tracking SDKs, or track you across other companies' apps and websites."
+  "li": "We do not sell your personal information, show ads, use advertising SDKs, or track you across other companies' apps and websites."
+ },
+ {
+  "li": "We use one analytics service, PostHog, to see which features are used and where people get stuck. It gets the names of actions in the app, with your plan and basic app and device details, under a code that stands for your account (or a random code before you sign in), never what you write, amounts, names or your email address. It is on unless you turn it off in Profile → App settings → Share usage stats (section 3.6)."
  },
  {
   "li": "You can edit, export and delete your data, and delete your account, in the app at any time (section 15)."
@@ -115,19 +118,40 @@ window.LEGAL = (function () {
   "p": "3.5 Information collected automatically"
  },
  {
-  "li": "Usage records — to run the Service, manage its costs and apply plan limits, the app keeps one usage record per day for your account. It counts app opens, AI requests and AI usage and how often features are used, and notes your plan and trial status, app version, platform and the email address on your account. It never contains the content of your tasks, notes, money, health data or conversations. We do not use third-party analytics, advertising or crash-reporting SDKs."
+  "li": "Usage records — to run the Service, manage its costs and apply plan limits, the app keeps one usage record per day for your account. It counts app opens, AI requests and AI usage, how often features are used, sign-up, setup, paywall, purchase, bank-email connection and notification events, error types and how well TrueDo's own answers worked, and notes your plan and trial status, what you paid for TrueDo Pro that day, app version and update, platform, iOS version, the region and language set on your iPhone (as short codes), whether Share usage stats is off, and the email address on your account. For a question TrueDo could not answer on your phone, it may keep the pattern of the question, made only of TrueDo's own common words and placeholders such as PERIOD or CATEGORY, never your own words, names or amounts. Apart from that, it never contains the content of your tasks, notes, money, health data or conversations. We do not use advertising SDKs or a separate crash-reporting service: when the app hits an error, it only counts the type of error and the page it happened on, never the error message. The one analytics service we use is described in section 3.6."
+ },
+ {
+  "li": "First-times record — the app also keeps one record of when things first happened on your account: your first open, first task, money entry, note, health log, habit, message and voice call, when you connected Bank emails, turned on notifications, started a trial or subscribed, when you last opened the app and on how many days, how you sign in, your plan, app version and platform, and each time you looked at the plans and what opened them, with the email address on your account. It holds times and counts only, never content, and it is not changed by the Share usage stats switch (section 3.6)."
  },
  {
   "li": "Plan and allowance — your plan, trial dates and how much of your daily AI allowance you have used, so that limits work across your devices."
  },
  {
-  "li": "Technical data — like any internet service, our service providers receive technical information when the app connects to them, such as your IP address, device and operating system type and app version, which they use to deliver and secure their services."
+  "li": "Technical data — like any internet service, our service providers receive technical information when the app connects to them, such as your IP address, device and operating system type and app version, which they use to deliver and secure their services. PostHog may also store your IP address with your usage statistics (section 3.6)."
  },
  {
   "li": "Notification token — if you allow notifications, a device token so that collaboration notifications can reach you (section 7)."
  },
  {
   "p": "We do not request location permission or collect location data from your device, and we do not collect your contacts, browsing history or advertising identifiers."
+ },
+ {
+  "p": "3.6 Usage statistics (you can turn this off)"
+ },
+ {
+  "p": "To see which features people use and where they get stuck, TrueDo sends usage statistics to PostHog, an analytics service provided by PostHog, Inc. and hosted in the United States. We started doing this on December 24, 2026. Each statistic records something that happened in the app, taken from a fixed list (for example \"app opened\", \"task added\", \"paywall viewed\" or which tab you opened), with the time it happened, sometimes with a fixed label such as the tab it happened on or the kind of error, together with your plan, the app's version, build and update numbers, your device type (iPhone or iPad) and screen size, your iOS version, the region and language set on your iPhone as short codes, and a random code for that visit to the app."
+ },
+ {
+  "p": "PostHog never receives the content of your tasks, notes, money, health data, conversations or emails, and never amounts, names, anything you type, your email address or your name. It knows your account only by a one-way code made from your account ID. We can match that code to your account; PostHog cannot. If you use the app before you sign in, the same statistics are sent under a random code created on your device, and when you sign in that code is joined to the code for your account. Screen recording, automatic capture of taps and text, and surveys are switched off. Like any internet service, PostHog's servers receive your IP address when the app connects to them, and PostHog may store it with the statistics. We have told PostHog not to use it to work out your location."
+ },
+ {
+  "p": "PostHog handles these statistics as our service provider. They are not used for advertising and are not used to track you across other companies' apps and websites. PostHog's terms also allow it to use its customers' data, after combining it or removing what identifies people, to develop its own products and AI models."
+ },
+ {
+  "p": "Once you are in the app, you can turn this off in Profile → App settings → Share usage stats. From then on the app records no new usage statistics for PostHog. Statistics recorded shortly before you switched it off may already be waiting and can still be sent. The app also still asks PostHog for the analytics tool's own settings each time it starts; that request carries no statistics, but PostHog's servers see your IP address when it is made. The switch is saved with your account, or on your device while you are signed out. So on a new device, or after you sign out, statistics are sent again until you sign in and your setting has loaded, or until you switch them off there too."
+ },
+ {
+  "p": "Turning the switch off also stops the extra counts in your usage record (section 3.5): setup steps, paywall, purchase and notification events, what you paid for TrueDo Pro, error types, and the record of which kinds of question TrueDo could answer on your phone. The counts your usage record has always kept continue: app opens, AI requests and AI usage, how often each feature is used, and how TrueDo's answers and cards were received. The record's notes also continue: your plan and trial status, app version and update, platform, iOS version, region and language codes and the email address on your account."
  },
  {
   "h2": "4. Device permissions"
@@ -178,7 +202,7 @@ window.LEGAL = (function () {
   "li": "To keep the Service safe: prevent abuse, fraud and misuse, enforce our Terms of Service and handle reports."
  },
  {
-  "li": "To understand, in aggregate, which features are used and what the Service costs to run, so that we can maintain and improve it."
+  "li": "To understand which features are used, where people get stuck and what the Service costs to run, so that we can maintain and improve it."
  },
  {
   "li": "To send you service messages (for example about security, your account or changes to our policies) and to respond to your requests."
@@ -307,6 +331,9 @@ window.LEGAL = (function () {
   "li": "Expo (650 Industries, Inc.) — delivers collaboration notifications (section 7.3)."
  },
  {
+  "li": "PostHog (PostHog, Inc.) — usage statistics, unless you turn them off (section 3.6). It receives each statistic with its time, your plan, the app's version and build, your device type and screen size, your iOS version and region and language codes, linked to a one-way code made from your account ID (or, before you sign in, a random code), and its servers receive your IP address. It never receives your content, your email address or your name. Unlike our other service providers, its terms also allow it to use customer data, after combining it or removing what identifies people, to develop its own products and AI models (section 3.6)."
+ },
+ {
   "li": "Market-data providers — when you search for or add stocks or Indian mutual funds, the app requests prices from Yahoo Finance or mfapi.in. Only the search term or symbol is sent, not your holdings or identity, although these services can see your IP address."
  },
  {
@@ -382,13 +409,13 @@ window.LEGAL = (function () {
   "li": "Consent — for TrueDo AI, Apple Health access, the health information you choose to record (which is special-category data that we process with your explicit consent), notifications and device permissions. You can withdraw consent at any time, without affecting processing that took place before."
  },
  {
-  "li": "Legitimate interests — to keep the Service secure, prevent abuse, understand usage and costs and improve the Service, where these interests are not overridden by your rights."
+  "li": "Legitimate interests — to keep the Service secure, prevent abuse, understand usage and costs (including the usage statistics in section 3.6, which you can turn off) and improve the Service, where these interests are not overridden by your rights."
  },
  {
   "li": "Legal obligation — to comply with the law."
  },
  {
-  "p": "Where India's Digital Personal Data Protection Act, 2023 applies, we process your personal data with your consent, which you give when you create an account and choose to use the features described in this policy, and for other legitimate uses that the law permits. You can withdraw your consent at any time (section 15)."
+  "p": "Where India's Digital Personal Data Protection Act, 2023 applies, we process your personal data with your consent, which you give when you create an account and choose to use the features described in this policy, and for other legitimate uses that the law permits. Usage statistics (section 3.6) are on by default from the first time you open the app, including before you create an account, and you can turn them off with the Share usage stats switch. You can withdraw your consent at any time (section 15)."
  },
  {
   "h2": "13. How long we keep data"
@@ -400,7 +427,7 @@ window.LEGAL = (function () {
   "li": "Items you delete — when you delete an item, it moves to Recently deleted (Profile → Recently deleted) and stays in your account for 30 days, so that you can restore it. After 30 days, or as soon as you delete it forever or empty Recently deleted, it is removed from our database, and its Vault files and photos are removed from file storage."
  },
  {
-  "li": "Deleting your account — Profile → Delete account deletes your profile, all your synced content (tasks, habits, money, health data, Vault items and files, chats and AI memory), your username, the invitations you sent or received, the sharing records for items you shared and your usage records, and then your sign-in account. If iOS asks you to sign in again to finish, your data has already been deleted; sign in once more to complete the deletion of your sign-in account."
+  "li": "Deleting your account — Profile → Delete account deletes your profile, all your synced content (tasks, habits, money, health data, Vault items and files, chats and AI memory), your username, the invitations you sent or received, the sharing records for items you shared and the usage records we keep (section 3.5), and then your sign-in account. If iOS asks you to sign in again to finish, your data has already been deleted; sign in once more to complete the deletion of your sign-in account."
  },
  {
   "li": "Shared content — when you delete your account, items you owned stop being available to the people you shared them with. Items other people shared with you, and their records of sharing them with you, stay in their accounts."
@@ -413,6 +440,9 @@ window.LEGAL = (function () {
  },
  {
   "li": "AI providers — Google keeps AI request logs for up to 55 days (section 6.8), and our relay's usage counters expire within 24 hours."
+ },
+ {
+  "li": "Usage statistics — PostHog keeps each usage statistic (section 3.6) for about one year and then deletes it in its regular clean-up, which can take up to about two more months, plus about two weeks in its backups. PostHog also keeps a short profile for your code (such as your plan, the app's version and build, your device type and your iOS version), which does not expire. Both are held under a one-way code, not under your name or email. Deleting your account does not remove the statistics already sent or the profile: the statistics expire as described here, and the profile stays unless you ask us to delete it first. To have both deleted, email ashishjhadeveloper@gmail.com before you delete your account, because we need your account to find them."
  },
  {
   "li": "Purchases — Apple and RevenueCat keep records of purchases as needed for accounting, tax and legal purposes, under their own policies. Deleting your account does not cancel your subscription."
@@ -451,6 +481,9 @@ window.LEGAL = (function () {
   "li": "turn off iPhone search (Profile → App settings → Show in iPhone search) and choose which notifications you get (Profile → App settings → Notifications);"
  },
  {
+  "li": "turn usage statistics off (Profile → App settings → Share usage stats);"
+ },
+ {
   "li": "erase your health data (Health → Settings → Reset health data) and stop Apple Health access (iOS Settings → Health → Data Access &amp; Devices);"
  },
  {
@@ -475,7 +508,7 @@ window.LEGAL = (function () {
   "h2": "16. Your health information"
  },
  {
-  "p": "Because health information is sensitive, here is a summary in one place. The health information we process includes your health profile, the meals, weight, steps, sleep and other entries you log, the daily totals read from Apple Health with your permission, the meal photos and descriptions you send for an estimate, and your health score. It comes from you, from Apple Health if you allow it, and from the AI estimates you ask for. We use it to show your health journal, score, reports and reminders and, if TrueDo AI is on, to answer your health-related requests and to write your monthly health read. It is stored with Google Firebase and, only when TrueDo AI is on and a feature needs it, processed by Google Gemini. We never sell it, use it for advertising or share it with data brokers. You can erase it at any time in Health → Settings → Reset health data, stop Apple Health access in iOS Settings, or contact us to exercise your rights."
+  "p": "Because health information is sensitive, here is a summary in one place. The health information we process includes your health profile, the meals, weight, steps, sleep and other entries you log, the daily totals read from Apple Health with your permission, the meal photos and descriptions you send for an estimate, and your health score. It comes from you, from Apple Health if you allow it, and from the AI estimates you ask for. We use it to show your health journal, score, reports and reminders and, if TrueDo AI is on, to answer your health-related requests and to write your monthly health read. It is stored with Google Firebase and, only when TrueDo AI is on and a feature needs it, processed by Google Gemini. PostHog (section 3.6) never receives your health information; it learns only that something happened, such as that the Health page was opened, a health entry was added or a health reminder was opened, never what the entry was. We never sell your health information, use it for advertising or share it with data brokers. You can erase your health information at any time in Health → Settings → Reset health data, stop Apple Health access in iOS Settings, or contact us to exercise your rights."
  },
  {
   "h2": "17. Changes to this policy"
@@ -501,7 +534,7 @@ window.LEGAL = (function () {
   "p": "Please read these Terms carefully. They include important limits on our liability (section 16) and explain how disputes are resolved (section 18). By creating an account, or by downloading, installing, accessing or using the Service, you agree to these Terms and acknowledge our Privacy Policy. If you do not agree, do not use the Service."
  },
  {
-  "note": "Effective December 20, 2026"
+  "note": "Effective December 24, 2026"
  },
  {
   "h2": "1. Definitions"
@@ -762,7 +795,7 @@ window.LEGAL = (function () {
   "h2": "10. Third-party services"
  },
  {
-  "p": "10.1 Services we rely on. The Service relies on, and works with, services provided by third parties, including Apple (the App Store, In-App Purchase, Sign in with Apple, Apple Health, notifications, speech recognition, widgets and search), Google (Firebase, Sign in with Google and the Gemini API), Cloudflare (our AI relay), RevenueCat (subscription management), Expo (delivery of collaboration notifications) and market-data providers (Yahoo Finance and mfapi.in). The App may also open websites and other apps, such as links you save or your payment apps."
+  "p": "10.1 Services we rely on. The Service relies on, and works with, services provided by third parties, including Apple (the App Store, In-App Purchase, Sign in with Apple, Apple Health, notifications, speech recognition, widgets and search), Google (Firebase, Sign in with Google and the Gemini API), Cloudflare (our AI relay), RevenueCat (subscription management), Expo (delivery of collaboration notifications), PostHog (usage statistics) and market-data providers (Yahoo Finance and mfapi.in). The App may also open websites and other apps, such as links you save or your payment apps."
  },
  {
   "p": "10.2 Their terms apply. Third-party services are governed by their own terms and privacy policies, and you agree to comply with any third-party terms that apply to your use of the Service (for example, your mobile data plan). We are not responsible for third-party services, websites, apps or content, including their availability, accuracy or practices, and we may change the providers we use."
@@ -1019,7 +1052,7 @@ window.LEGAL = (function () {
   "h2": "Your privacy comes first"
  },
  {
-  "li": "Your data syncs securely to your account, so you can pick up on any device."
+  "li": "Your data syncs securely to your account, so you can carry on where you left off on your other devices."
  },
  {
   "li": "No ads, no ad trackers, and we never sell your data."
