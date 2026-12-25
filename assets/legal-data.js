@@ -4,13 +4,13 @@
 window.LEGAL = (function () {
   const APP = "TrueDo";
   const CONTACT = "ashishjhadeveloper@gmail.com";
-  const EFFECTIVE = "December 24, 2026";
+  const EFFECTIVE = "December 25, 2026";
   const PRIVACY = [
  {
   "p": "This Privacy Policy explains how TrueDo collects, uses, shares, stores and protects your personal information when you use the TrueDo app for iPhone and iPad and the related services we provide (together, the \"Service\"), and the choices and rights you have. In this policy, \"TrueDo\", \"we\", \"us\" and \"our\" mean Ashish Jha, the individual developer who provides the Service. Please read it together with our Terms of Service. If you do not agree with this policy, please do not use the Service."
  },
  {
-  "note": "Effective December 24, 2026"
+  "note": "Effective December 25, 2026"
  },
  {
   "h2": "1. Key points"
@@ -152,6 +152,18 @@ window.LEGAL = (function () {
  },
  {
   "p": "Turning the switch off also stops the extra counts in your usage record (section 3.5): setup steps, paywall, purchase and notification events, what you paid for TrueDo Pro, error types, and the record of which kinds of question TrueDo could answer on your phone. The counts your usage record has always kept continue: app opens, AI requests and AI usage, how often each feature is used, and how TrueDo's answers and cards were received. The record's notes also continue: your plan and trial status, app version and update, platform, iOS version, region and language codes and the email address on your account."
+ },
+ {
+  "p": "3.7 Learning that helps everyone (you can turn this off)"
+ },
+ {
+  "p": "When you show TrueDo what a question means, for example by tapping \"Yes, that's it\", it remembers that way of asking on your account. Since December 25, 2026, if you are signed in, the app also sends us the pattern of that question, so that TrueDo can understand the same way of asking for everyone. This is on by default. A pattern can only be made of words from a fixed list of everyday words built into the app and placeholders, such as \"how much spent CATEGORY PERIOD\". It is sent with the kind of answer it leads to, its language and whether it turned out right or wrong."
+ },
+ {
+  "p": "If a question contains any word that is not on that list, such as the name of a person, shop or place you typed, its pattern is not sent at all. Your messages, names, amounts, dates, tasks, notes, health information and anything from your bank emails are never part of it, and it is not used to train AI models. We store each pattern with a scrambled code made from your account ID, used only to count how many different people confirmed it and to limit misuse, not with your name or email address. A pattern is shared with other people's apps only after enough different people have confirmed it and we have reviewed it, and nothing in it shows who it came from."
+ },
+ {
+  "p": "To stop sending patterns, turn off Profile → App settings → Share usage stats. What TrueDo has learned for you keeps working."
  },
  {
   "h2": "4. Device permissions"
@@ -409,13 +421,13 @@ window.LEGAL = (function () {
   "li": "Consent — for TrueDo AI, Apple Health access, the health information you choose to record (which is special-category data that we process with your explicit consent), notifications and device permissions. You can withdraw consent at any time, without affecting processing that took place before."
  },
  {
-  "li": "Legitimate interests — to keep the Service secure, prevent abuse, understand usage and costs (including the usage statistics in section 3.6, which you can turn off) and improve the Service, where these interests are not overridden by your rights."
+  "li": "Legitimate interests — to keep the Service secure, prevent abuse, understand usage and costs (including the usage statistics in section 3.6, which you can turn off) and improve the Service (including the question patterns in section 3.7, which you can turn off), where these interests are not overridden by your rights."
  },
  {
   "li": "Legal obligation — to comply with the law."
  },
  {
-  "p": "Where India's Digital Personal Data Protection Act, 2023 applies, we process your personal data with your consent, which you give when you create an account and choose to use the features described in this policy, and for other legitimate uses that the law permits. Usage statistics (section 3.6) are on by default from the first time you open the app, including before you create an account, and you can turn them off with the Share usage stats switch. You can withdraw your consent at any time (section 15)."
+  "p": "Where India's Digital Personal Data Protection Act, 2023 applies, we process your personal data with your consent, which you give when you create an account and choose to use the features described in this policy, and for other legitimate uses that the law permits. Usage statistics (section 3.6) are on by default from the first time you open the app, including before you create an account, and sending question patterns (section 3.7) is on by default once you are signed in. You can turn both off with the Share usage stats switch. You can withdraw your consent at any time (section 15)."
  },
  {
   "h2": "13. How long we keep data"
@@ -443,6 +455,9 @@ window.LEGAL = (function () {
  },
  {
   "li": "Usage statistics — PostHog keeps each usage statistic (section 3.6) for about one year and then deletes it in its regular clean-up, which can take up to about two more months, plus about two weeks in its backups. PostHog also keeps a short profile for your code (such as your plan, the app's version and build, your device type and your iOS version), which does not expire. Both are held under a one-way code, not under your name or email. Deleting your account does not remove the statistics already sent or the profile: the statistics expire as described here, and the profile stays unless you ask us to delete it first. To have both deleted, email ashishjhadeveloper@gmail.com before you delete your account, because we need your account to find them."
+ },
+ {
+  "li": "Question patterns — each pattern your app sends (section 3.7) is deleted after about 30 days. The pattern's running count, with the scrambled codes of the people who confirmed or corrected it, is kept for as long as we use or review the pattern, including after you delete your account. To have your code removed, email ashishjhadeveloper@gmail.com before you delete your account."
  },
  {
   "li": "Purchases — Apple and RevenueCat keep records of purchases as needed for accounting, tax and legal purposes, under their own policies. Deleting your account does not cancel your subscription."
@@ -481,7 +496,7 @@ window.LEGAL = (function () {
   "li": "turn off iPhone search (Profile → App settings → Show in iPhone search) and choose which notifications you get (Profile → App settings → Notifications);"
  },
  {
-  "li": "turn usage statistics off (Profile → App settings → Share usage stats);"
+  "li": "turn usage statistics and the sharing of question patterns off (Profile → App settings → Share usage stats);"
  },
  {
   "li": "erase your health data (Health → Settings → Reset health data) and stop Apple Health access (iOS Settings → Health → Data Access &amp; Devices);"
@@ -534,7 +549,7 @@ window.LEGAL = (function () {
   "p": "Please read these Terms carefully. They include important limits on our liability (section 16) and explain how disputes are resolved (section 18). By creating an account, or by downloading, installing, accessing or using the Service, you agree to these Terms and acknowledge our Privacy Policy. If you do not agree, do not use the Service."
  },
  {
-  "note": "Effective December 24, 2026"
+  "note": "Effective December 25, 2026"
  },
  {
   "h2": "1. Definitions"
