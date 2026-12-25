@@ -4,13 +4,13 @@
 window.LEGAL = (function () {
   const APP = "TrueDo";
   const CONTACT = "ashishjhadeveloper@gmail.com";
-  const EFFECTIVE = "December 25, 2026";
+  const EFFECTIVE = "December 26, 2026";
   const PRIVACY = [
  {
-  "p": "This Privacy Policy explains how TrueDo collects, uses, shares, stores and protects your personal information when you use the TrueDo app for iPhone and iPad and the related services we provide (together, the \"Service\"), and the choices and rights you have. In this policy, \"TrueDo\", \"we\", \"us\" and \"our\" mean Ashish Jha, the individual developer who provides the Service. Please read it together with our Terms of Service. If you do not agree with this policy, please do not use the Service."
+  "p": "This Privacy Policy explains how TrueDo collects, uses, shares, stores and protects your personal information when you use the TrueDo app for iPhone and iPad and the related services we provide (together, the \"Service\"), and the choices and rights you have. Section 3.8 covers visits to our website, truedo.app. In this policy, \"TrueDo\", \"we\", \"us\" and \"our\" mean Ashish Jha, the individual developer who provides the Service. Please read it together with our Terms of Service. If you do not agree with this policy, please do not use the Service."
  },
  {
-  "note": "Effective December 25, 2026"
+  "note": "Effective December 26, 2026"
  },
  {
   "h2": "1. Key points"
@@ -34,7 +34,10 @@ window.LEGAL = (function () {
   "li": "Bank emails is optional and off until you connect Gmail. TrueDo then reads only bank and card alert emails, on your iPhone, and saves the amount, merchant and date of each spend or income to your account, like an entry you add yourself. Your emails themselves are never stored or sent to our servers or to AI (section 3.4)."
  },
  {
-  "li": "We do not sell your personal information, show ads, use advertising SDKs, or track you across other companies' apps and websites."
+  "li": "We never sell your personal information. The app shows no ads, uses no advertising SDKs and does not track you across other companies' apps and websites, and nothing you keep in TrueDo is used for advertising."
+ },
+ {
+  "li": "Our website, truedo.app, uses Meta cookies to see whether our own ads work, only if you allow it when you visit (section 3.8). This has no connection to your TrueDo account or anything in the app."
  },
  {
   "li": "We use one analytics service, PostHog, to see which features are used and where people get stuck. It gets the names of actions in the app, with your plan and basic app and device details, under a code that stands for your account (or a random code before you sign in), never what you write, amounts, names or your email address. It is on unless you turn it off in Profile → App settings → Share usage stats (section 3.6)."
@@ -133,7 +136,7 @@ window.LEGAL = (function () {
   "li": "Notification token — if you allow notifications, a device token so that collaboration notifications can reach you (section 7)."
  },
  {
-  "p": "We do not request location permission or collect location data from your device, and we do not collect your contacts, browsing history or advertising identifiers."
+  "p": "The app does not request location permission or collect location data from your device, and it does not collect your contacts, browsing history or advertising identifiers."
  },
  {
   "p": "3.6 Usage statistics (you can turn this off)"
@@ -164,6 +167,21 @@ window.LEGAL = (function () {
  },
  {
   "p": "To stop sending patterns, turn off Profile → App settings → Share usage stats. What TrueDo has learned for you keeps working."
+ },
+ {
+  "p": "3.8 Our website, truedo.app (only if you allow it)"
+ },
+ {
+  "p": "When you visit truedo.app, we ask whether we may use cookies from Meta, the company behind Facebook and Instagram, to see whether our ads there bring people to TrueDo. Nothing from Meta loads unless you choose Allow. If you choose No thanks, or your browser sends a Global Privacy Control signal, the website works in exactly the same way without it."
+ },
+ {
+  "p": "If you allow it, Meta receives the address of each page you open on truedo.app and the page that brought you there, whether you tap a link to the App Store, the time, your IP address, your browser and device type, and the codes in Meta's cookies, including the code Meta adds to the link when you arrive from one of its ads. This is sent from your browser, and may also be passed on by a server that Meta runs for us. It never includes your name, your email address or anything from your TrueDo account: no tasks, money, health information, notes or messages."
+ },
+ {
+  "p": "We use this to count visits and App Store taps from our ads and to show our ads to people who may find TrueDo useful. Meta can link it to your Facebook or Instagram account and also uses it under its own privacy policy (https://www.facebook.com/privacy/policy), including to choose which ads you see."
+ },
+ {
+  "p": "You can change your mind at any time with Cookie choices at the bottom of every page on truedo.app. If you turn it off, the website stops sending anything to Meta and removes its Meta cookies from your browser. We keep your choice in your browser for up to 12 months and then ask again. We share this information with Meta only with your consent."
  },
  {
   "h2": "4. Device permissions"
@@ -220,10 +238,13 @@ window.LEGAL = (function () {
   "li": "To send you service messages (for example about security, your account or changes to our policies) and to respond to your requests."
  },
  {
+  "li": "To see whether our ads work, only for visitors to our website who allow it (section 3.8)."
+ },
+ {
   "li": "To comply with the law and respond to lawful requests from public authorities."
  },
  {
-  "p": "We do not sell your personal information, use it for advertising or marketing profiles, or use it to make decisions about you based solely on automated processing that produce legal or similarly significant effects."
+  "p": "We do not sell your personal information, use anything from your account or the app for advertising or marketing profiles, or make decisions about you based solely on automated processing that produce legal or similarly significant effects."
  },
  {
   "h2": "6. TrueDo AI and Google Gemini"
@@ -319,7 +340,7 @@ window.LEGAL = (function () {
   "h2": "8. Service providers and other disclosures"
  },
  {
-  "p": "We share personal information only as described in this policy: with service providers that process it on our behalf under contracts or terms that limit how they may use it, with the people you choose to share with, and in the limited cases below. We do not sell or rent personal information, and we do not share it for targeted advertising."
+  "p": "We share personal information only as described in this policy: with service providers that process it on our behalf under contracts or terms that limit how they may use it, with the people you choose to share with, and in the limited cases below. We do not sell or rent personal information. We do not share it for targeted advertising either, except for the website visits described in section 3.8, and only if you allow it."
  },
  {
   "li": "Google (Firebase Authentication, Cloud Firestore and Cloud Storage for Firebase) — your account and sign-in, and the storage and sync of your data and files."
@@ -344,6 +365,9 @@ window.LEGAL = (function () {
  },
  {
   "li": "PostHog (PostHog, Inc.) — usage statistics, unless you turn them off (section 3.6). It receives each statistic with its time, your plan, the app's version and build, your device type and screen size, your iOS version and region and language codes, linked to a one-way code made from your account ID (or, before you sign in, a random code), and its servers receive your IP address. It never receives your content, your email address or your name. Unlike our other service providers, its terms also allow it to use customer data, after combining it or removing what identifies people, to develop its own products and AI models (section 3.6)."
+ },
+ {
+  "li": "Meta (Meta Platforms, Inc. and Meta Platforms Ireland Limited) — visits to our website, truedo.app, only if you allow it there (section 3.8). The app sends nothing to Meta. Unlike most of our service providers, Meta also uses this information for its own purposes, under its own privacy policy."
  },
  {
   "li": "Market-data providers — when you search for or add stocks or Indian mutual funds, the app requests prices from Yahoo Finance or mfapi.in. Only the search term or symbol is sent, not your holdings or identity, although these services can see your IP address."
@@ -418,7 +442,7 @@ window.LEGAL = (function () {
   "li": "Contract — to provide the Service you signed up for, including your account, sync, features and subscriptions."
  },
  {
-  "li": "Consent — for TrueDo AI, Apple Health access, the health information you choose to record (which is special-category data that we process with your explicit consent), notifications and device permissions. You can withdraw consent at any time, without affecting processing that took place before."
+  "li": "Consent — for TrueDo AI, Apple Health access, the health information you choose to record (which is special-category data that we process with your explicit consent), notifications and device permissions, and Meta cookies on our website (section 3.8). You can withdraw consent at any time, without affecting processing that took place before."
  },
  {
   "li": "Legitimate interests — to keep the Service secure, prevent abuse, understand usage and costs (including the usage statistics in section 3.6, which you can turn off) and improve the Service (including the question patterns in section 3.7, which you can turn off), where these interests are not overridden by your rights."
@@ -455,6 +479,9 @@ window.LEGAL = (function () {
  },
  {
   "li": "Usage statistics — PostHog keeps each usage statistic (section 3.6) for about one year and then deletes it in its regular clean-up, which can take up to about two more months, plus about two weeks in its backups. PostHog also keeps a short profile for your code (such as your plan, the app's version and build, your device type and your iOS version), which does not expire. Both are held under a one-way code, not under your name or email. Deleting your account does not remove the statistics already sent or the profile: the statistics expire as described here, and the profile stays unless you ask us to delete it first. To have both deleted, email ashishjhadeveloper@gmail.com before you delete your account, because we need your account to find them."
+ },
+ {
+  "li": "Website cookies — if you allow Meta cookies on truedo.app (section 3.8), they stay in your browser for up to 90 days after your last visit, or until you turn them off or clear them. Meta keeps the information it receives under its own privacy policy."
  },
  {
   "li": "Question patterns — each pattern your app sends (section 3.7) is deleted after about 30 days. The pattern's running count, with the scrambled codes of the people who confirmed or corrected it, is kept for as long as we use or review the pattern, including after you delete your account. To have your code removed, email ashishjhadeveloper@gmail.com before you delete your account."
@@ -517,7 +544,7 @@ window.LEGAL = (function () {
   "p": "15.4 Complaints. If you are not satisfied with our response, you can complain to a data protection authority: in India, the Data Protection Board of India (after first raising your grievance with us); in the EU or EEA, the supervisory authority where you live or work; and in the UK, the Information Commissioner's Office."
  },
  {
-  "p": "15.5 United States. Depending on your state, you may have rights to know about, access, correct and delete your personal information, and to opt out of its sale, its sharing for targeted advertising, or certain profiling. We do not sell or share personal information for targeted advertising, and we use sensitive information, such as health information, only to provide the Service you ask for. If we deny your request, you may appeal by replying to our decision."
+  "p": "15.5 United States. Depending on your state, you may have rights to know about, access, correct and delete your personal information, and to opt out of its sale, its sharing for targeted advertising, or certain profiling. We do not sell personal information. We share it for targeted advertising only through the Meta cookies on our website, only if you allow them (section 3.8), and you can opt out at any time with Cookie choices at the bottom of every page there. We use sensitive information, such as health information, only to provide the Service you ask for. If we deny your request, you may appeal by replying to our decision."
  },
  {
   "h2": "16. Your health information"
@@ -549,7 +576,7 @@ window.LEGAL = (function () {
   "p": "Please read these Terms carefully. They include important limits on our liability (section 16) and explain how disputes are resolved (section 18). By creating an account, or by downloading, installing, accessing or using the Service, you agree to these Terms and acknowledge our Privacy Policy. If you do not agree, do not use the Service."
  },
  {
-  "note": "Effective December 25, 2026"
+  "note": "Effective December 26, 2026"
  },
  {
   "h2": "1. Definitions"
@@ -1070,7 +1097,7 @@ window.LEGAL = (function () {
   "li": "Your data syncs securely to your account, so you can carry on where you left off on your other devices."
  },
  {
-  "li": "No ads, no ad trackers, and we never sell your data."
+  "li": "No ads and no ad trackers in the app, and we never sell your data."
  },
  {
   "li": "TrueDo AI is optional: turn it on or off at any time in Profile → AI &amp; your data."
