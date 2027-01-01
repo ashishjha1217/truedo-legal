@@ -4,13 +4,13 @@
 window.LEGAL = (function () {
   const APP = "TrueDo";
   const CONTACT = "ashishjhadeveloper@gmail.com";
-  const EFFECTIVE = "December 25, 2026";
+  const EFFECTIVE = "January 1, 2027";
   const PRIVACY = [
  {
   "p": "This Privacy Policy explains how TrueDo collects, uses, shares, stores and protects your personal information when you use the TrueDo app for iPhone and iPad and the related services we provide (together, the \"Service\"), and the choices and rights you have. In this policy, \"TrueDo\", \"we\", \"us\" and \"our\" mean Ashish Jha, the individual developer who provides the Service. Please read it together with our Terms of Service. If you do not agree with this policy, please do not use the Service."
  },
  {
-  "note": "Effective December 25, 2026"
+  "note": "Effective January 1, 2027"
  },
  {
   "h2": "1. Key points"
@@ -34,7 +34,10 @@ window.LEGAL = (function () {
   "li": "Bank emails is optional and off until you connect Gmail. TrueDo then reads only bank and card alert emails, on your iPhone, and saves the amount, merchant and date of each spend or income to your account, like an entry you add yourself. Your emails themselves are never stored or sent to our servers or to AI (section 3.4)."
  },
  {
-  "li": "We do not sell your personal information, show ads, use advertising SDKs, or track you across other companies' apps and websites."
+  "li": "We never sell your personal information. The app shows no ads, and nothing you keep in TrueDo is used for advertising."
+ },
+ {
+  "li": "We advertise TrueDo on Facebook and Instagram. To see which of those ads work, the app tells Meta that it was installed and opened, that an account was created, that our plans were viewed, and that a trial or subscription started and its price. It never sends your content, your name or your email address. Meta gets your iPhone's advertising identifier only if you tap Allow when iOS asks, and you can turn all of this off in Profile → App settings → Share usage stats (section 3.8)."
  },
  {
   "li": "We use one analytics service, PostHog, to see which features are used and where people get stuck. It gets the names of actions in the app, with your plan and basic app and device details, under a code that stands for your account (or a random code before you sign in), never what you write, amounts, names or your email address. It is on unless you turn it off in Profile → App settings → Share usage stats (section 3.6)."
@@ -133,7 +136,7 @@ window.LEGAL = (function () {
   "li": "Notification token — if you allow notifications, a device token so that collaboration notifications can reach you (section 7)."
  },
  {
-  "p": "We do not request location permission or collect location data from your device, and we do not collect your contacts, browsing history or advertising identifiers."
+  "p": "The app does not request location permission or collect location data from your device, and it does not collect your contacts or browsing history. It uses your iPhone's advertising identifier only if you allow tracking when iOS asks (section 3.8)."
  },
  {
   "p": "3.6 Usage statistics (you can turn this off)"
@@ -166,10 +169,25 @@ window.LEGAL = (function () {
   "p": "To stop sending patterns, turn off Profile → App settings → Share usage stats. What TrueDo has learned for you keeps working."
  },
  {
+  "p": "3.8 Meta in the app: which ads bring people to TrueDo"
+ },
+ {
+  "p": "This section applies from version 2.2.0 of the iPhone app. We advertise TrueDo on Facebook and Instagram, and use Meta's software in the iPhone app to see which ads lead people to install and subscribe. It tells Meta only these things: that the app was installed, and when it is opened and for how long; that an account was created; that our plans were viewed; and that a free trial or a paid subscription started, with the plan's price or the amount paid for it and its currency. When a trial later becomes a paid subscription, RevenueCat, which manages our subscriptions, may tell Meta that too, with the amount, the product and a one-way code made from your account ID."
+ },
+ {
+  "p": "With these, Meta receives a random code its software creates for this installation, your device model, iOS version, language, time zone, screen size, mobile network, storage size and similar device details, the app's version, and your IP address. It never receives your tasks, notes, money entries, health information, documents, conversations or emails, or your name or email address. We have switched off the parts of Meta's software that can read text fields, buttons or the screen."
+ },
+ {
+  "p": "When you first open TrueDo, iOS asks whether it may track your activity across other companies' apps and websites. Nothing is sent to Meta before you answer. If you tap Allow, Meta also receives your iPhone's advertising identifier and can link these events to your Facebook or Instagram account, and may use them under its own privacy policy (https://www.facebook.com/privacy/policy), including to choose which ads you see. If you tap Ask App Not to Track, the identifier is not shared, and what is sent is marked as not to be used to track you. TrueDo works in exactly the same way whichever you choose. You can change your answer in iOS Settings → Privacy &amp; Security → Tracking."
+ },
+ {
+  "p": "If your iPhone's region is in the European Economic Area, the United Kingdom or Switzerland, or we cannot tell your region, nothing is sent to Meta unless you tap Allow. Everywhere else it is on once you have answered, unless you turn it off. To turn it off at any time, use Profile → App settings → Share usage stats: from then on the app records nothing more for Meta, though an event from the moments before may already be on its way. The switch is saved with your account, or on your device while you are signed out."
+ },
+ {
   "h2": "4. Device permissions"
  },
  {
-  "p": "Every permission is optional, is requested only when you first use the feature that needs it, and the rest of the app keeps working if you decline. You can change any of them later in iOS Settings."
+  "p": "Every permission is optional and, apart from tracking, which iOS asks about when you first open the app, is requested only when you first use the feature that needs it, and the rest of the app keeps working if you decline. You can change any of them later in iOS Settings."
  },
  {
   "li": "Camera — to scan a meal with the AI food scanner, or to take or scan a photo or document for your Vault."
@@ -191,6 +209,9 @@ window.LEGAL = (function () {
  },
  {
   "li": "Face ID — to unlock locked Vault folders and albums. Face ID is handled entirely by iOS; your face data never reaches TrueDo or our servers."
+ },
+ {
+  "li": "Tracking — so that Meta can tell us whether one of our ads brought you to TrueDo, as described in section 3.8. iOS asks once, when you first open the app."
  },
  {
   "li": "Notifications — for the reminders and summaries you choose and for collaboration alerts. You can switch each type off in Profile → App settings → Notifications."
@@ -220,10 +241,13 @@ window.LEGAL = (function () {
   "li": "To send you service messages (for example about security, your account or changes to our policies) and to respond to your requests."
  },
  {
+  "li": "To see whether our ads work, as described in section 3.8."
+ },
+ {
   "li": "To comply with the law and respond to lawful requests from public authorities."
  },
  {
-  "p": "We do not sell your personal information, use it for advertising or marketing profiles, or use it to make decisions about you based solely on automated processing that produce legal or similarly significant effects."
+  "p": "We do not sell your personal information, use your content for advertising or marketing profiles, or make decisions about you based solely on automated processing that produce legal or similarly significant effects."
  },
  {
   "h2": "6. TrueDo AI and Google Gemini"
@@ -319,7 +343,7 @@ window.LEGAL = (function () {
   "h2": "8. Service providers and other disclosures"
  },
  {
-  "p": "We share personal information only as described in this policy: with service providers that process it on our behalf under contracts or terms that limit how they may use it, with the people you choose to share with, and in the limited cases below. We do not sell or rent personal information, and we do not share it for targeted advertising."
+  "p": "We share personal information only as described in this policy: with service providers that process it on our behalf under contracts or terms that limit how they may use it, with the people you choose to share with, and in the limited cases below. We do not sell or rent personal information. We do not share it for targeted advertising either, except the app events described in section 3.8."
  },
  {
   "li": "Google (Firebase Authentication, Cloud Firestore and Cloud Storage for Firebase) — your account and sign-in, and the storage and sync of your data and files."
@@ -344,6 +368,9 @@ window.LEGAL = (function () {
  },
  {
   "li": "PostHog (PostHog, Inc.) — usage statistics, unless you turn them off (section 3.6). It receives each statistic with its time, your plan, the app's version and build, your device type and screen size, your iOS version and region and language codes, linked to a one-way code made from your account ID (or, before you sign in, a random code), and its servers receive your IP address. It never receives your content, your email address or your name. Unlike our other service providers, its terms also allow it to use customer data, after combining it or removing what identifies people, to develop its own products and AI models (section 3.6)."
+ },
+ {
+  "li": "Meta (Meta Platforms, Inc. and Meta Platforms Ireland Limited) — the few app events listed in section 3.8, unless you turn them off. It never receives your content, your name or your email address. Unlike most of our service providers, Meta also uses this information for its own purposes, under its own privacy policy."
  },
  {
   "li": "Market-data providers — when you search for or add stocks or Indian mutual funds, the app requests prices from Yahoo Finance or mfapi.in. Only the search term or symbol is sent, not your holdings or identity, although these services can see your IP address."
@@ -418,16 +445,16 @@ window.LEGAL = (function () {
   "li": "Contract — to provide the Service you signed up for, including your account, sync, features and subscriptions."
  },
  {
-  "li": "Consent — for TrueDo AI, Apple Health access, the health information you choose to record (which is special-category data that we process with your explicit consent), notifications and device permissions. You can withdraw consent at any time, without affecting processing that took place before."
+  "li": "Consent — for TrueDo AI, Apple Health access, the health information you choose to record (which is special-category data that we process with your explicit consent), notifications and device permissions, tracking when iOS asks and, in the European Economic Area, the United Kingdom and Switzerland, everything the app sends to Meta (section 3.8). You can withdraw consent at any time, without affecting processing that took place before."
  },
  {
-  "li": "Legitimate interests — to keep the Service secure, prevent abuse, understand usage and costs (including the usage statistics in section 3.6, which you can turn off) and improve the Service (including the question patterns in section 3.7, which you can turn off), where these interests are not overridden by your rights."
+  "li": "Legitimate interests — to keep the Service secure, prevent abuse, understand usage and costs (including the usage statistics in section 3.6, which you can turn off) and improve the Service (including the question patterns in section 3.7, which you can turn off), and, outside the European Economic Area, the United Kingdom and Switzerland, to see which of our ads work (section 3.8, which you can turn off), where these interests are not overridden by your rights."
  },
  {
   "li": "Legal obligation — to comply with the law."
  },
  {
-  "p": "Where India's Digital Personal Data Protection Act, 2023 applies, we process your personal data with your consent, which you give when you create an account and choose to use the features described in this policy, and for other legitimate uses that the law permits. Usage statistics (section 3.6) are on by default from the first time you open the app, including before you create an account, and sending question patterns (section 3.7) is on by default once you are signed in. You can turn both off with the Share usage stats switch. You can withdraw your consent at any time (section 15)."
+  "p": "Where India's Digital Personal Data Protection Act, 2023 applies, we process your personal data with your consent, which you give when you create an account and choose to use the features described in this policy, and for other legitimate uses that the law permits. Usage statistics (section 3.6) are on by default from the first time you open the app, and the events that show us which ads work (section 3.8) once you have answered the tracking question, both including before you create an account, and sending question patterns (section 3.7) is on by default once you are signed in. You can turn all of these off with the Share usage stats switch. You can withdraw your consent at any time (section 15)."
  },
  {
   "h2": "13. How long we keep data"
@@ -455,6 +482,9 @@ window.LEGAL = (function () {
  },
  {
   "li": "Usage statistics — PostHog keeps each usage statistic (section 3.6) for about one year and then deletes it in its regular clean-up, which can take up to about two more months, plus about two weeks in its backups. PostHog also keeps a short profile for your code (such as your plan, the app's version and build, your device type and your iOS version), which does not expire. Both are held under a one-way code, not under your name or email. Deleting your account does not remove the statistics already sent or the profile: the statistics expire as described here, and the profile stays unless you ask us to delete it first. To have both deleted, email ashishjhadeveloper@gmail.com before you delete your account, because we need your account to find them."
+ },
+ {
+  "li": "Events sent to Meta (section 3.8) — kept by Meta under its own privacy policy."
  },
  {
   "li": "Question patterns — each pattern your app sends (section 3.7) is deleted after about 30 days. The pattern's running count, with the scrambled codes of the people who confirmed or corrected it, is kept for as long as we use or review the pattern, including after you delete your account. To have your code removed, email ashishjhadeveloper@gmail.com before you delete your account."
@@ -496,7 +526,7 @@ window.LEGAL = (function () {
   "li": "turn off iPhone search (Profile → App settings → Show in iPhone search) and choose which notifications you get (Profile → App settings → Notifications);"
  },
  {
-  "li": "turn usage statistics and the sharing of question patterns off (Profile → App settings → Share usage stats);"
+  "li": "turn usage statistics, the sharing of question patterns and the events sent to Meta off (Profile → App settings → Share usage stats);"
  },
  {
   "li": "erase your health data (Health → Settings → Reset health data) and stop Apple Health access (iOS Settings → Health → Data Access &amp; Devices);"
@@ -517,7 +547,7 @@ window.LEGAL = (function () {
   "p": "15.4 Complaints. If you are not satisfied with our response, you can complain to a data protection authority: in India, the Data Protection Board of India (after first raising your grievance with us); in the EU or EEA, the supervisory authority where you live or work; and in the UK, the Information Commissioner's Office."
  },
  {
-  "p": "15.5 United States. Depending on your state, you may have rights to know about, access, correct and delete your personal information, and to opt out of its sale, its sharing for targeted advertising, or certain profiling. We do not sell or share personal information for targeted advertising, and we use sensitive information, such as health information, only to provide the Service you ask for. If we deny your request, you may appeal by replying to our decision."
+  "p": "15.5 United States. Depending on your state, you may have rights to know about, access, correct and delete your personal information, and to opt out of its sale, its sharing for targeted advertising, or certain profiling. We do not sell personal information. We share it for targeted advertising only through the app events in section 3.8. You can opt out at any time with Profile → App settings → Share usage stats. We use sensitive information, such as health information, only to provide the Service you ask for. If we deny your request, you may appeal by replying to our decision."
  },
  {
   "h2": "16. Your health information"
@@ -549,7 +579,7 @@ window.LEGAL = (function () {
   "p": "Please read these Terms carefully. They include important limits on our liability (section 16) and explain how disputes are resolved (section 18). By creating an account, or by downloading, installing, accessing or using the Service, you agree to these Terms and acknowledge our Privacy Policy. If you do not agree, do not use the Service."
  },
  {
-  "note": "Effective December 25, 2026"
+  "note": "Effective January 1, 2027"
  },
  {
   "h2": "1. Definitions"
@@ -810,7 +840,7 @@ window.LEGAL = (function () {
   "h2": "10. Third-party services"
  },
  {
-  "p": "10.1 Services we rely on. The Service relies on, and works with, services provided by third parties, including Apple (the App Store, In-App Purchase, Sign in with Apple, Apple Health, notifications, speech recognition, widgets and search), Google (Firebase, Sign in with Google and the Gemini API), Cloudflare (our AI relay), RevenueCat (subscription management), Expo (delivery of collaboration notifications), PostHog (usage statistics) and market-data providers (Yahoo Finance and mfapi.in). The App may also open websites and other apps, such as links you save or your payment apps."
+  "p": "10.1 Services we rely on. The Service relies on, and works with, services provided by third parties, including Apple (the App Store, In-App Purchase, Sign in with Apple, Apple Health, notifications, speech recognition, widgets and search), Google (Firebase, Sign in with Google and the Gemini API), Cloudflare (our AI relay), RevenueCat (subscription management), Expo (delivery of collaboration notifications), PostHog (usage statistics), Meta (which of our ads work) and market-data providers (Yahoo Finance and mfapi.in). The App may also open websites and other apps, such as links you save or your payment apps."
  },
  {
   "p": "10.2 Their terms apply. Third-party services are governed by their own terms and privacy policies, and you agree to comply with any third-party terms that apply to your use of the Service (for example, your mobile data plan). We are not responsible for third-party services, websites, apps or content, including their availability, accuracy or practices, and we may change the providers we use."
@@ -1070,7 +1100,7 @@ window.LEGAL = (function () {
   "li": "Your data syncs securely to your account, so you can carry on where you left off on your other devices."
  },
  {
-  "li": "No ads, no ad trackers, and we never sell your data."
+  "li": "No ads in the app, and we never sell your data."
  },
  {
   "li": "TrueDo AI is optional: turn it on or off at any time in Profile → AI &amp; your data."
